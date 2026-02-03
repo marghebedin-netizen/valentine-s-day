@@ -1,0 +1,121 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial;
+  background: linear-gradient(135deg, #ffd3e6, #ffe9f3);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+/* Card */
+.card {
+  width: 340px;
+  padding: 30px;
+  border-radius: 26px;
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+/* Titolo */
+h1 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #444;
+}
+
+/* Pulsanti */
+.buttons {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  flex: 1;
+  height: 48px;
+  border: none;
+  border-radius: 999px;
+  font-weight: 800;
+}
+
+#yes {
+  background: linear-gradient(135deg, #ff2d86, #ff5aa7);
+  color: white;
+  cursor: pointer;
+}
+
+/* NO disabilitato */
+#no {
+  background: white;
+  color: #999;
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+/* Sezione sorpresa */
+#surprise {
+  display: none;
+  animation: fadeIn 0.8s ease forwards;
+}
+
+/* Contenuti */
+.big-text {
+  font-size: 20px;
+  font-weight: 800;
+  color: #ff2d86;
+  margin-bottom: 12px;
+}
+
+.secret-text {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+/* Immagini */
+.photo {
+  width: 100%;
+  border-radius: 18px;
+  margin: 12px 0;
+  display: block;
+}
+
+/* Bottone messaggio segreto */
+#secretBtn {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #ff2d86;
+  cursor: pointer;
+  text-decoration: underline;
+  user-select: none;
+}
+
+/* Stati nascosti */
+#secretContent {
+  display: none;
+}
+
+/* Cuoricini */
+.heart {
+  position: fixed;
+  bottom: -20px;
+  font-size: 20px;
+  animation: floatUp 5s linear forwards;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-120vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.96); }
+  to   { opacity: 1; transform: scale(1); }
+}

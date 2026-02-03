@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Valentine Surprise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="card">
+    <h1 id="title">Will you be my Valentine?</h1>
+
+    <div class="buttons" id="buttons">
+      <button id="yes" type="button">YES</button>
+      <button id="no" type="button" aria-disabled="true">NO</button>
+    </div>
+
+    <!-- CONTENUTO DOPO YES -->
+    <section id="surprise">
+      <div id="initialContent">
+        <div class="big-text">
+          Yippie ti amo più dell'infinito 💖
+        </div>
+
+        <img class="photo" src="foto-principale.jpg" alt="foto carina">
+
+        <div id="secretBtn">
+          💌 Clicca per il messaggio segreto
+        </div>
+      </div>
+
+      <!-- CONTENUTO SEGRETO -->
+      <div id="secretContent">
+        <div class="secret-text">
+          Dopo cena sarai il mio dolcino 😏🔥💓
+        </div>
+
+        <img class="photo" src="foto-segreta.jpg" alt="foto segreta">
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
